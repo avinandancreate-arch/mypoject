@@ -1,0 +1,28 @@
+
+{
+  "name": "Sentinel Surveillance OS",
+  "short_name": "Sentinel",
+  "description": "Enterprise-grade surveillance dashboard with neural intelligence analysis.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2562/2562635.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2562/2562635.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0a0f18",
+  "background_color": "#0a0f18",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
